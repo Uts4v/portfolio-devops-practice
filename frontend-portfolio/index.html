@@ -15,21 +15,6 @@
   </style>
 </head>
 <body>
-  <h1>Utsav's Portfolio</h1>
-  <p>DevOps learner building real pipelines.</p>
-
-  <h2>Projects</h2>
-  <div id="projects">Loading...</div>
-
-  <h2>Account</h2>
-  <p><small>Demo only. Please don't use a real password.</small></p>
-  <div class="card">
-    <input id="username" placeholder="Username" autocomplete="username">
-    <input id="password" type="password" placeholder="Password (8+ characters)" autocomplete="current-password">
-    <button id="registerBtn">Register</button>
-    <button id="loginBtn">Login</button>
-    <div id="msg"></div>
-  </div>
 
   <script>
     fetch("/api/projects")
