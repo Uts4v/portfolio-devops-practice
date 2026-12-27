@@ -1,0 +1,20 @@
+services:
+  frontend-portfolio:
+    build: ./frontend-portfolio
+    ports:
+      - "8081:80"
+
+  frontend-blog:
+    build: ./frontend-blog
+    ports:
+      - "8082:80"
+
+  backend-auth:
+    build: ./backend-auth
+    ports:
+      - "5001:5000"
+
+  backend-projects:
+    build: ./backend-projects
+    ports:
+      - "5002:5000"
